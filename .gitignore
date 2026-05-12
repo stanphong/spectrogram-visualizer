@@ -1,0 +1,23 @@
+# Dataset & audio files
+emotion-classifier/ravdess/
+emotion-classifier/ravdess.zip
+*.wav
+*.mp3
+
+# Trained model weights
+emotion-classifier/emotion_ast.pt
+
+# Generated outputs
+spectrograms.png
+emotion-classifier/confusion_matrix.png
+emotion-classifier/learning_curves.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
